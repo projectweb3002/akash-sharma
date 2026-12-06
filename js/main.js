@@ -269,12 +269,11 @@
             headers: { 'Content-Type': 'text/plain;charset=utf-8' },
             body: JSON.stringify(payload)
           });
-          if (successBox) {
-            successBox.style.display = 'block';
-            successBox.textContent = 'Your enquiry has been sent. Thank you — I will get back to you soon.';
-          }
-          contactForm.reset();
-          document.querySelectorAll('.pill-toggle.selected').forEach((p) => p.classList.remove('selected'));
+        
+// Redirect to Thank You page after submission
+window.location.href = 'thank-you.html';
+return;
+
         } catch (error) {
           if (successBox) {
             successBox.style.display = 'block';
