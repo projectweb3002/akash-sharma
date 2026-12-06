@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#040711" />
+  <title>Thank You — Akash Sharma</title>
+  <meta name="description" content="Your project enquiry has been received. Thank you for reaching out to Akash Sharma." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script>
+    (function () {
+      var theme = localStorage.getItem('akash-theme') || 'dark';
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+  <script src="js/main.js" defer></script>
+  <style>
+    .thankyou-page { min-height: 100svh; position: relative; isolation: isolate; overflow: hidden; display: flex; flex-direction: column; }
+    .thankyou-page::before, .thankyou-page::after { content: ""; position: fixed; z-index: -2; pointer-events: none; border-radius: 50%; filter: blur(2px); }
+    .thankyou-page::before { width: 560px; height: 560px; top: 7%; left: -220px; background: radial-gradient(circle, var(--accent-glow), transparent 68%); }
+    .thankyou-page::after { width: 620px; height: 620px; right: -260px; bottom: -220px; background: radial-gradient(circle, rgba(100, 75, 220, .16), transparent 68%); }
+    .ty-topbar { width: min(100% - 48px, 1240px); margin: 0 auto; min-height: 82px; display: flex; align-items: center; justify-content: space-between; gap: 18px; }
+    .ty-brand { display: inline-flex; align-items: center; gap: 11px; font-weight: 800; letter-spacing: -.04em; font-size: 1.08rem; }
+    .ty-brand-mark { width: 34px; height: 34px; display: grid; place-items: center; border-radius: 11px; color: white; background: linear-gradient(140deg,#60a5fa,#1d4ed8); box-shadow: 0 8px 24px rgba(37,99,235,.28); }
+    .ty-top-actions { display: flex; align-items: center; gap: 12px; }
+    .ty-theme { min-height: 42px; padding: 0 15px; display: inline-flex; align-items: center; gap: 9px; border: 1px solid var(--border-strong); border-radius: 999px; color: var(--text); background: var(--bg-card); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); font: 700 .78rem var(--font-sans); }
+    .ty-main { width: min(100% - 48px, 1080px); margin: auto; padding: 54px 0 76px; display: grid; place-items: center; flex: 1; }
+    .ty-panel { width: 100%; position: relative; overflow: hidden; padding: clamp(30px, 6vw, 76px); border: 1px solid var(--border-strong); border-radius: clamp(24px, 3vw, 38px); background: linear-gradient(145deg, var(--bg-card-hover), var(--bg-card)); box-shadow: 0 35px 100px rgba(0,0,0,.18), inset 0 1px 0 rgba(255,255,255,.16); backdrop-filter: blur(28px) saturate(150%); -webkit-backdrop-filter: blur(28px) saturate(150%); text-align: center; }
+    .ty-panel::before { content: ""; position: absolute; inset: 0; pointer-events: none; border-radius: inherit; background: linear-gradient(125deg, rgba(255,255,255,.12), transparent 28%, transparent 70%, rgba(59,130,246,.08)); }
+    .ty-orb-wrap { width: 154px; height: 154px; margin: 0 auto 28px; position: relative; display: grid; place-items: center; }
+    .ty-orb-halo { position: absolute; inset: 0; border-radius: 50%; background: radial-gradient(circle, var(--accent-glow), transparent 70%); filter: blur(12px); animation: ty-pulse 4s ease-in-out infinite; }
+    .ty-orb { position: relative; width: 112px; height: 112px; border-radius: 36% 64% 58% 42% / 43% 40% 60% 57%; transform: rotate(-24deg); background: radial-gradient(circle at 28% 22%, rgba(255,255,255,.95), rgba(255,255,255,.32) 12%, transparent 28%), radial-gradient(circle at 68% 72%, rgba(37,99,235,.78), transparent 42%), linear-gradient(135deg, rgba(255,255,255,.65), rgba(96,165,250,.16) 42%, rgba(30,64,175,.5)); border: 1px solid rgba(255,255,255,.62); box-shadow: inset -12px -14px 26px rgba(5,15,45,.28), inset 8px 8px 22px rgba(255,255,255,.48), 0 22px 48px rgba(37,99,235,.25); backdrop-filter: blur(12px); animation: ty-float 7s ease-in-out infinite; }
+    .ty-orb::after { content: ""; position: absolute; width: 42px; height: 12px; top: 22px; left: 20px; border-radius: 50%; transform: rotate(-35deg); background: rgba(255,255,255,.62); filter: blur(5px); }
+    .ty-check { position: absolute; right: 5px; bottom: 9px; width: 43px; height: 43px; display: grid; place-items: center; border: 1px solid rgba(255,255,255,.7); border-radius: 50%; color: white; background: linear-gradient(145deg,#34d399,#059669); box-shadow: 0 10px 25px rgba(5,150,105,.32); }
+    .ty-kicker { display: inline-flex; align-items: center; gap: 9px; margin-bottom: 22px; padding: 8px 13px; border: 1px solid rgba(16,185,129,.28); border-radius: 999px; color: #10b981; background: rgba(16,185,129,.08); font-size: .7rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+    .ty-kicker-dot { width: 7px; height: 7px; border-radius: 50%; background: #10b981; box-shadow: 0 0 14px #10b981; }
+    .ty-title { max-width: 790px; margin: 0 auto 18px; font-size: clamp(2.5rem, 6.6vw, 5.35rem); line-height: .99; letter-spacing: -.075em; font-weight: 800; color: var(--text); }
+    .ty-title span { color: var(--accent-bright); }
+    .ty-copy { max-width: 590px; margin: 0 auto; color: var(--text-muted); font-size: clamp(.96rem, 1.6vw, 1.1rem); line-height: 1.85; }
+    .ty-confirm { width: fit-content; max-width: 100%; margin: 28px auto 0; padding: 11px 16px; display: flex; align-items: center; justify-content: center; gap: 9px; border: 1px solid var(--border); border-radius: 14px; background: rgba(16,185,129,.07); color: var(--text); font-size: .84rem; font-weight: 700; }
+    .ty-next { margin: 46px auto 0; padding-top: 30px; border-top: 1px solid var(--border); }
+    .ty-next-label { margin-bottom: 22px; color: var(--text-subtle); font-size: .68rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
+    .ty-steps { display: grid; grid-template-columns: repeat(3,1fr); gap: 12px; text-align: left; }
+    .ty-step { min-height: 112px; padding: 17px; border: 1px solid var(--border); border-radius: 17px; background: rgba(255,255,255,.025); }
+    .ty-step-num { display: block; margin-bottom: 10px; color: var(--accent-bright); font-size: .72rem; font-weight: 800; letter-spacing: .08em; }
+    .ty-step strong { display: block; margin-bottom: 5px; color: var(--text); font-size: .88rem; }
+    .ty-step p { font-size: .76rem; line-height: 1.6; }
+    .ty-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+    .ty-btn { min-height: 49px; padding: 0 22px; display: inline-flex; align-items: center; justify-content: center; gap: 10px; border: 1px solid var(--border-strong); border-radius: 13px; color: var(--text); background: var(--bg-card); font-size: .86rem; font-weight: 800; transition: transform .25s ease, border-color .25s ease, background .25s ease; }
+    .ty-btn:hover { transform: translateY(-3px); border-color: var(--accent-bright); }
+    .ty-btn-primary { color: white; border-color: transparent; background: linear-gradient(135deg,#3b82f6,#1d4ed8); box-shadow: 0 12px 28px rgba(37,99,235,.24); }
+    .ty-footer { width: min(100% - 48px, 1240px); margin: 0 auto; padding: 0 0 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; color: var(--text-subtle); font-size: .72rem; }
+    .ty-footer a { color: var(--text-muted); }
+    @keyframes ty-float { 0%,100% { transform: translateY(0) rotate(-24deg); } 50% { transform: translateY(-12px) rotate(-14deg); } }
+    @keyframes ty-pulse { 0%,100% { opacity: .65; transform: scale(.9); } 50% { opacity: 1; transform: scale(1.08); } }
+    @media (max-width: 640px) {
+      .ty-topbar { width: min(100% - 32px, 1240px); min-height: 68px; }
+      .ty-main { width: min(100% - 28px, 1080px); padding: 24px 0 42px; }
+      .ty-panel { padding: 30px 19px 24px; border-radius: 25px; }
+      .ty-orb-wrap { width: 124px; height: 124px; margin-bottom: 21px; }
+      .ty-orb { width: 91px; height: 91px; }
+      .ty-check { width: 36px; height: 36px; right: 1px; bottom: 5px; }
+      .ty-kicker { margin-bottom: 18px; font-size: .61rem; letter-spacing: .11em; }
+      .ty-title { font-size: clamp(2.55rem, 12vw, 3.65rem); letter-spacing: -.07em; }
+      .ty-copy { font-size: .9rem; line-height: 1.75; }
+      .ty-confirm { margin-top: 22px; font-size: .75rem; padding: 10px 12px; }
+      .ty-next { margin-top: 32px; padding-top: 24px; }
+      .ty-steps { grid-template-columns: 1fr; gap: 9px; }
+      .ty-step { min-height: 0; display: grid; grid-template-columns: 38px 1fr; column-gap: 8px; padding: 13px 14px; }
+      .ty-step-num { grid-row: span 2; margin: 2px 0 0; }
+      .ty-step strong { margin-bottom: 2px; }
+      .ty-step p { font-size: .73rem; }
+      .ty-actions { display: grid; grid-template-columns: 1fr; margin-top: 25px; }
+      .ty-btn { width: 100%; min-height: 48px; }
+      .ty-footer { width: min(100% - 32px, 1240px); padding-bottom: 18px; flex-direction: column; text-align: center; gap: 6px; }
+    }
+    @media (prefers-reduced-motion: reduce) { .ty-orb, .ty-orb-halo { animation: none; } .ty-btn { transition: none; } }
+  </style>
+</head>
+<body>
+  <div class="thankyou-page">
+    <header class="ty-topbar">
+      <a href="index.html" class="ty-brand" aria-label="Akash Sharma home">
+        
+        <span>Akash Sharma</span>
+      </a>
+      <div class="ty-top-actions">
+        <button type="button" class="ty-theme" data-theme-toggle aria-label="Toggle light and dark theme">
+          <span aria-hidden="true">◐</span><span class="theme-toggle-label">Dark</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="ty-main">
+      <section class="ty-panel" aria-labelledby="thankyou-title">
+        
+        
+        <h1 class="ty-title" id="thankyou-title">Your next big move <span>starts here.</span></h1>
+        <p class="ty-copy">Thanks for reaching out. Your enquiry has been received, and I appreciate you considering me for your project. I'll review the details and get back to you shortly.</p>
+        <div class="ty-confirm">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>
+          Your enquiry has been submitted.
+        </div>
+
+        <div class="ty-next">
+          <div class="ty-next-label">What happens next</div>
+          <div class="ty-steps">
+            <div class="ty-step"><span class="ty-step-num">01</span><strong>Review</strong><p>I'll go through your project details and requirements.</p></div>
+            <div class="ty-step"><span class="ty-step-num">02</span><strong>Understand</strong><p>I'll look at your goals and identify the right direction.</p></div>
+            <div class="ty-step"><span class="ty-step-num">03</span><strong>Connect</strong><p>I'll reach out using the contact details you provided.</p></div>
+          </div>
+        </div>
+
+        <div class="ty-actions">
+          <a class="ty-btn ty-btn-primary" href="work.html">Explore My Work <span aria-hidden="true">↗</span></a>
+          <a class="ty-btn" href="index.html">Back to Home <span aria-hidden="true">→</span></a>
+          <a class="ty-btn" href="https://www.linkedin.com/in/akash-sharma-283527308/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="ty-footer">
+      <span>© 2026 Akash Sharma · Performance Marketing &amp; SEO</span>
+      <a href="mailto:akashjangid09092003@gmail.com">Have another question? Get in touch ↗</a>
+    </footer>
+  </div>
+</body>
+</html>
