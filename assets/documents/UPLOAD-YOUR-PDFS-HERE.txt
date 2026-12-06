@@ -1,0 +1,6 @@
+Add your own PDF files to this folder using these exact filenames:
+- Akash-Sharma-Resume.pdf
+- Akash-Sharma-Marketing-Certificate.pdf
+
+The About page download buttons already point to these filenames.
+The actual PDF documents were not included in the ZIP you supplied, so they must be added before the links can download a file.

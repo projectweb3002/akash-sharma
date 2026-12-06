@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Akash Sharma</title>
+  <meta name="description" content="Start a website, marketing campaign, or creative production project with Akash Sharma." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script>
+    (function() {
+      var t = localStorage.getItem('akash-theme') || 'dark';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <script src="js/main.js" defer></script>
+</head><body>
+  <header class="site-header">
+    <div class="container header-inner">
+
+      <nav class="nav-pill" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="work.html" class="nav-link">Work</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="Toggle Light and Dark Mode">
+          <span class="theme-toggle-thumb">
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+            </svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="5"/>
+              <line x1="12" y1="1" x2="12" y2="3"/>
+              <line x1="12" y1="21" x2="12" y2="23"/>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+              <line x1="1" y1="12" x2="3" y2="12"/>
+              <line x1="21" y1="12" x2="23" y2="12"/>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+            </svg>
+          </span>
+          <span class="theme-toggle-label">Dark</span>
+        </button>
+
+        <a href="contact.html" class="btn btn-sm btn-primary header-cta">Hire me</a>
+
+        <button type="button" id="mobile-menu-btn" class="menu-btn" aria-label="Open Menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer" aria-label="Mobile Navigation">
+    <a href="index.html" class="">Home</a>
+    <a href="work.html" class="">Work</a>
+    <a href="about.html" class="">About</a>
+    <a href="contact.html" class="active">Contact</a>
+    <a href="contact.html" class="btn btn-accent" style="margin-top: 8px; text-align: center;">Hire me</a>
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="section-kicker">Start a Conversation</div>
+        <h1>Let's Build Something Worth Scaling.</h1>
+        <p>Tell me about your website, campaign goals, or creative needs. I respond within 24 hours with a clear roadmap.</p>
+      </div>
+    </section>
+
+    <section class="arch-section" style="padding-top: 64px;">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <div class="cap-card" style="margin-bottom: 24px;">
+            <div class="section-kicker">Direct Channels</div>
+            <h3 style="margin-bottom: 14px;">Available for Q1–Q2 Projects</h3>
+            <p style="margin-bottom: 20px;">Taking on select website builds, performance ad retainers, and commercial creative sprints.</p>
+            <div style="display: flex; flex-direction: column; gap: 12px; font-weight: 700; font-size: 0.94rem;">
+              <div>Email: <a href="mailto:akashjangid09092003@gmail.com" style="color: var(--accent-bright);">akashjangid09092003@gmail.com</a></div>
+              <div>Phone: <a href="tel:+919521335637" style="color: var(--accent-bright);">+91 95213 35637</a></div>
+              <div><a href="https://www.linkedin.com/in/akash-sharma-283527308/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a> · <a href="https://www.instagram.com/sky_xyz._/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></div>
+              <div>Location: <span style="color: var(--text-muted);">India · Working Worldwide</span></div>
+              <div>Response Time: <span style="color: var(--text-muted);">Under 24 Hours</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-card reveal">
+          <form id="contact-form">
+            <div class="form-group">
+              <label class="form-label">What are we building?</label>
+              <div class="pill-select-group">
+                <button type="button" class="pill-toggle selected">Custom Website</button>
+                <button type="button" class="pill-toggle">Meta / Google Ads</button>
+                <button type="button" class="pill-toggle">Marketing Creatives</button>
+                <button type="button" class="pill-toggle">Full Growth Retainer</button>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="name">Your Name</label>
+              <input class="form-input" id="name" name="name" type="text" placeholder="e.g., Aarav Mehta" required />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="email">Work Email</label>
+              <input class="form-input" id="email" name="email" type="email" placeholder="you@company.com" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="phone">Phone (optional)</label>
+              <input class="form-input" id="phone" name="phone" type="tel" placeholder="+91..." />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="brief">Project Brief &amp; Goals</label>
+              <textarea class="form-textarea" id="brief" name="brief" rows="4" placeholder="Share your timeline, target metrics, or links..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-accent" style="width: 100%;">Send Project Inquiry →</button>
+
+            <div id="form-success" class="form-success" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 20h16"/>
+            <path d="M7 20v-4"/>
+            <path d="M12 20v-6.5"/>
+            <path d="M17 20v-9"/>
+            <path d="M5 13l4.5-4 3.5 2.5L19 5"/>
+            <path d="M15 5h4v4"/>
+          </svg>
+        </span>
+        <span>Akash Sharma</span>
+      </a>
+
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="work.html">Work</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <p style="font-size: 0.84rem; color: var(--text-subtle);">© 2026 Akash Sharma. Digital Marketing · Performance Marketing · SEO</p>
+    </div>
+  </footer>
+</body>
+</html>
