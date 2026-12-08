@@ -357,7 +357,6 @@ p { color: var(--text-muted); font-weight: 500; }
   border-radius: 10px;
   font-weight: 700;
   font-size: 1rem;
-  color: var(--text-muted);
 }
 .mobile-drawer a.active, .mobile-drawer a:hover {
   background: var(--btn-secondary-bg);
