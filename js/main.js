@@ -231,7 +231,7 @@
     const contactForm = document.getElementById('contact-form');
     if (contactForm) {
       // Paste the deployed Google Apps Script Web App URL here after setup.
-      const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbyN19cg1rHrntAzvpMCuDS-k6_QV03_LU34UxUopR2DCeRKdOrNLlfMl4OIK7xMPF8u/exec';
+      const GOOGLE_SCRIPT_URL = 'PASTE_GOOGLE_APPS_SCRIPT_WEB_APP_URL_HERE';
       contactForm.addEventListener('submit', async (e) => {
         e.preventDefault();
         const successBox = document.getElementById('form-success');
@@ -269,11 +269,12 @@
             headers: { 'Content-Type': 'text/plain;charset=utf-8' },
             body: JSON.stringify(payload)
           });
-        
-// Redirect to Thank You page after submission
-window.location.href = 'thank-you.html';
-return;
-
+          if (successBox) {
+            successBox.style.display = 'block';
+            successBox.textContent = 'Your enquiry has been sent. Thank you — I will get back to you soon.';
+          }
+          contactForm.reset();
+          document.querySelectorAll('.pill-toggle.selected').forEach((p) => p.classList.remove('selected'));
         } catch (error) {
           if (successBox) {
             successBox.style.display = 'block';
